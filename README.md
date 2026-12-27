@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Design-Systems — Tokens, typography and UI previews">
+</p>
+
 # 🎨 Design-Systems
 
 <p align="center">
