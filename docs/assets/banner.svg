@@ -1,18 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">Design-Systems</title><desc id="d">A modernist sculpture formed from geometric design primitives, balancing form, rhythm and color.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbf5eb"/><stop offset="1" stop-color="#f2d4bd"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4476b6"/><stop offset="1" stop-color="#253d83"/></linearGradient><linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc268"/><stop offset="1" stop-color="#e16b48"/></linearGradient><radialGradient id="pink" cx=".28" cy=".22" r=".8"><stop stop-color="#fbc4c0"/><stop offset=".45" stop-color="#e58b8f"/><stop offset="1" stop-color="#ad4d68"/></radialGradient><clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath></defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-<g clip-path="url(#c)">
-<ellipse cx="960" cy="260" rx="214" ry="30" fill="#a7624e" opacity=".16"/>
-<path d="M781 257V123A89 89 0 0 1 959 123V257H905V127A35 35 0 0 0 835 127V257Z" fill="#203b78" transform="translate(22 8)"/>
-<path d="M781 257V123A89 89 0 0 1 959 123V257H905V127A35 35 0 0 0 835 127V257Z" fill="url(#blue)"/>
-<path d="M781 123A89 89 0 0 1 959 123" stroke="#93add6" stroke-width="3" fill="none"/>
-<path d="M936 237L1122 237 1163 259 977 259Z" fill="#d58d56"/><path d="M977 259H1163V276H977Z" fill="#a95941"/><path d="M936 237L977 259V276L936 254Z" fill="#ba6c49"/>
-<path d="M951 237L1050 44 1144 237Z" fill="#bd6343" transform="translate(11 1)"/><path d="M951 237L1050 44 1144 237Z" fill="url(#orange)"/><path d="M1050 44L951 237" stroke="#ffe8b3" stroke-width="2.5"/>
-<circle cx="958" cy="181" r="61" fill="#92506b" opacity=".2" transform="translate(7 11)"/><circle cx="959" cy="181" r="61" fill="url(#pink)"/>
-<ellipse cx="938" cy="160" rx="23" ry="12" fill="#ffe4d2" opacity=".3" transform="rotate(-44 938 160)"/>
-<path d="M813 258H892M1009 277H1135" stroke="#fbe0c2" stroke-width="2" opacity=".75"/>
-</g>
-<text x="65" y="135" fill="#292d40" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-4">Design</text>
-<text x="65" y="215" fill="#292d40" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-4">Systems</text>
-<text x="72" y="254" fill="#6b5456" font-family="Arial,sans-serif" font-size="25">A collection of visual languages</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Design Systems</title>
+  <desc id="d">Three type and color specimens from a collection of 150 design systems. Editorial, brutalism and HUD.</desc>
+  <path fill="#fcf9ee" d="M0 0h1200v300H0z"/>
+  <path fill="#f6c4c0" d="M540 0h220v300H540z"/>
+  <path fill="#ffeb21" d="M760 0h220v300H760z"/>
+  <path fill="#06120b" d="M980 0h220v300H980z"/>
+  <g font-family="Arial, sans-serif" fill="#151510">
+    <text x="35" y="131" font-size="66" font-weight="bold" letter-spacing="-4">Design Systems</text>
+    <text x="38" y="196" font-size="28">150 token sets and HTML previews</text>
+    <g text-anchor="middle">
+      <text x="650" y="166" font-family="Georgia, serif" font-size="125" font-style="italic">Aa</text>
+      <text x="650" y="243" font-family="Georgia, serif" font-size="29">Editorial</text>
+      <text x="870" y="166" font-size="121" letter-spacing="-8" font-weight="900">Aa</text>
+      <text x="870" y="243" font-size="24" font-weight="bold">BRUTALISM</text>
+      <g font-family="monospace" fill="#35ff74">
+        <text x="1090" y="166" font-size="117">Aa</text>
+        <text x="1090" y="243" font-size="26">[ HUD ]</text>
+      </g>
+    </g>
+    <path stroke="#151510" d="M563 184h174M563 44h174"/>
+    <path stroke="#151510" stroke-width="10" d="M782 190h176"/>
+    <path fill="none" stroke="#35ff74" stroke-width="3" d="M1002 76V44h32m112 0h32v32m0 82v32h-32m-112 0h-32v-32"/>
+  </g>
 </svg>
